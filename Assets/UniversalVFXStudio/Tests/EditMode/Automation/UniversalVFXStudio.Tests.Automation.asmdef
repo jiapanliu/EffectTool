@@ -1,0 +1,30 @@
+{
+  "name": "UniversalVFXStudio.Tests.Automation",
+  "references": [
+    "UniversalVFXStudio.Runtime",
+    "UniversalVFXStudio.Editor",
+    "UniversalVFXStudio.Automation.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": false,
+  "versionDefines": [
+    {
+      "name": "com.unity.nuget.newtonsoft-json",
+      "expression": "3.0.0",
+      "define": "UVFX_HAS_JSON"
+    }
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll",
+    "Newtonsoft.Json.dll"
+  ],
+  "defineConstraints": [
+    "UVFX_HAS_JSON"
+  ]
+}

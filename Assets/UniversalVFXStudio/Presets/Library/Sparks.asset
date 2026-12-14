@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bd40dfea13ad534291877ef67ba4c33, type: 3}
+  m_Name: Sparks
+  m_EditorClassIdentifier: 
+  profileId: a86ce77bf2b045d3b30af4e98b4427ba
+  schemaVersion: 1
+  revision: 1
+  mode: 1
+  duration: 1.2
+  defaults:
+    color: {r: 1, g: 1, b: 1, a: 1}
+    intensity: 1
+    size: 1
+    offset: {x: 0, y: 0, z: 0}
+    particles: 1
+  parameters: []
+  layers:
+  - id: e4f35f27198e424ab2410eae5ac6571c
+    label: Sparks
+    enabled: 1
+    delay: 0
+    duration: 1.2
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 90}
+    modules:
+    - rid: 7764307175823900697
+  references:
+    version: 2
+    RefIds:
+    - rid: 7764307175823900697
+      type: {class: ParticleOutput, ns: UniversalVFXStudio, asm: UniversalVFXStudio.Runtime}
+      data:
+        id: 442e8dd8b8544d109f5a82a6a21b5b16
+        typeId: uvfx.output.burst
+        dataVersion: 1
+        enabled: 1
+        material: {fileID: 2100000, guid: 7fb2d9ba5f86c6a46be393126ec84f83, type: 2}
+        bindings: 31
+        tint: {r: 1, g: 0.46, b: 0.1, a: 1}
+        gain: 2.3
+        pan: {x: 0, y: 0}
+        main: {fileID: 0}
+        mask: {fileID: 2800000, guid: 546053cbf5a4e414ab3700c3a79c76f1, type: 3}
+        tintProperty: _Tint
+        nativeTemplate: {fileID: 0}
+        simulationSpace: 0
+        renderMode: 1
+        particleMesh: {fileID: 0}
+        customData: 0
+        textureSheet: 0
+        customValue: {x: 1, y: 1, z: 1, w: 1}
+        columns: 1
+        rows: 1
+        count: 22
+        speed: 2.2
+        spread: 40
+        lifetime: 1
+        particleSize: 0.12
+        span: 0.28

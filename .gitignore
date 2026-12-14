@@ -1,0 +1,139 @@
+# Unity generated folders (repository root only)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Bb]undles/
+/[Ll]ogs/
+/UserSettings/
+/[Yy]oo/
+/[Hh]ybridCLRData/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Cc]aptures/
+/[Cc]rashReports/
+
+# YooAsset generated output in StreamingAssets
+/Assets/StreamingAssets/[Yy]oo/
+/Assets/StreamingAssets/[Yy]oo.meta
+
+# Local artifact workspace (scripts, evidence, backups and acceptance builds)
+/.artifact-work/
+/[Tt]mp/
+
+# Documentation stays versioned: design baselines, source art, prompts,
+# manifests and UI processing/style profiles are project inputs.
+# Ignore only local review output and redundant packaged art deliveries.
+/docs/Art/Production/**/Review/
+/docs/Art/Production/**/previews/
+/docs/Art/Production/**/gallery*.html
+/docs/Art/Production/**/*.zip
+/docs/Art/Production/**/verification*.json
+
+# Office/LibreOffice lock files beside the archived design documents
+/docs/**/~$*
+/docs/**/.~lock.*#
+
+# Disposable screenshots; keep gameplay textures and their .meta files
+/Assets/Screenshots/
+/Assets/Screenshots.meta
+
+# Art delivery folders also contain source art and scripts: do not ignore output/.
+# Only generated previews and validation reports are disposable.
+/output/**/previews/
+/output/**/*_preview_*.png
+/output/**/validation.json
+/Assets/HotUpdate/Gameplay/Monsters/**/Art/**/validation.json
+/Assets/HotUpdate/Gameplay/Monsters/**/Art/**/validation.json.meta
+/Assets/HotUpdate/Gameplay/Monsters/**/Art/**/*_preview_*.png
+/Assets/HotUpdate/Gameplay/Monsters/**/Art/**/*_preview_*.png.meta
+
+# IDE and local agent state
+/.vs/
+/.idea/
+/.vscode/
+/.codex/
+/.agents/
+/.dotnet/
+/.dotnetcli/
+/.dotnetcli_home/
+/.aws/
+/.azure/
+
+# Tool dependencies and interpreter caches (including Unity-imported cache meta)
+node_modules/
+__pycache__/
+__pycache__.meta
+*.py[cod]
+*.py[cod].meta
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Unity-generated project files
+/*.csproj
+!/Server/Server.csproj
+/*.sln
+/*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+sysinfo.txt
+
+# Build and crash artifacts
+crashlytics-build.properties
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+
+# Test runners, coverage and local reports
+[Tt]est[Rr]esults/
+/coverage/
+*.trx
+
+# Server build/runtime data
+/Server/[Bb]in/
+/Server/[Bb]in_*/
+/Server/[Oo]bj/
+/Server.Tests/[Bb]in/
+/Server.Tests/[Oo]bj/
+# Also cover nested tooling projects, not just the two server projects.
+[Bb]in/
+[Oo]bj/
+/Server/[Ss]aves/
+/ServerData/[Ss]aves/
+/ServerData/ValleySaves/
+/ServerData/DevValley/
+/ServerData/database.local.json
+
+# Private local settings; keep example files and public configuration in Git.
+*.local.json
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Local cleanup and tool logs
+/.legacy-cleanup-backup/
+/copy_file.log
+
+# Operating-system files
+.DS_Store
+.DS_Store?
+Thumbs.db
+
+# Keep Unity assets and .meta, vendor DLLs, package lock files, ConfigSource,
+# ServerData/Config, Assets/HotUpdate/Data/Generated, HotUpdateAssets/Codes and
+# HybridCLRGenerate in Git. These are current build/import inputs; removing
+# them requires a separate reproducible-generation workflow.

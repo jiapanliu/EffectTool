@@ -1,0 +1,1928 @@
+{
+  "schemaVersion": 1,
+  "effectId": "b8b37dc2a0824aad89ac7b4fdb0104f4",
+  "globalSettings": {
+    "color": {
+      "r": 1,
+      "g": 1,
+      "b": 1,
+      "a": 1
+    },
+    "intensity": 1,
+    "size": 1,
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "particles": true
+  },
+  "timeline": {
+    "mode": "StartLoopEnd",
+    "duration": 1.25,
+    "startDuration": 0.125,
+    "endDuration": 0.25
+  },
+  "exposedParameters": [
+    {
+      "key": "Width",
+      "unit": "m",
+      "description": "主干包络宽度",
+      "type": "Float",
+      "min": 0.05,
+      "max": 0.48,
+      "number": 0.355,
+      "color": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "vector": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "toggle": true
+    },
+    {
+      "key": "NoiseAmplitude",
+      "unit": "m",
+      "description": "路径横向起伏",
+      "type": "Float",
+      "min": 0,
+      "max": 0.95,
+      "number": 0.48,
+      "color": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "vector": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "toggle": true
+    },
+    {
+      "key": "BranchDensity",
+      "unit": "",
+      "description": "侧枝比例",
+      "type": "Float",
+      "min": 0,
+      "max": 1,
+      "number": 0.72,
+      "color": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "vector": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "toggle": true
+    },
+    {
+      "key": "UpdateRate",
+      "unit": "Hz",
+      "description": "形状重采样频率",
+      "type": "Float",
+      "min": 1,
+      "max": 50,
+      "number": 23,
+      "color": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "vector": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "toggle": true
+    }
+  ],
+  "layers": [
+    {
+      "id": "9bf8317b4e774dce8c0c518ded67f792",
+      "label": "游电 · 主脉与分支",
+      "group": "形体",
+      "enabled": true,
+      "mute": false,
+      "solo": false,
+      "start": 0,
+      "delay": 0,
+      "duration": 1.25,
+      "speed": 1,
+      "loop": false,
+      "loopCount": 1,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "modules": [
+        {
+          "shape": "Branch",
+          "radius": 1.33,
+          "width": 0.265,
+          "degrees": 145,
+          "fresnel": 0,
+          "taper": 1,
+          "segments": 128,
+          "sides": 12,
+          "rays": 14,
+          "height": 2,
+          "length": 2,
+          "turns": 2,
+          "padding": 0,
+          "pivot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "custom": null,
+          "pathKind": "Line",
+          "dynamicEndpoint": false,
+          "distanceUV": false,
+          "animateModifiers": false,
+          "profile": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                0.68,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.23,
+                1.1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.58,
+                0.81,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.77,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0.37,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "vertexColor": {
+            "mode": "Blend",
+            "colors": [
+              [
+                0,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            "alphas": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "modifiers": [],
+          "points": [
+            {
+              "x": -1,
+              "y": 0,
+              "z": 0
+            },
+            {
+              "x": 0,
+              "y": 0.35,
+              "z": 0
+            },
+            {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "material": "ed199385733b6094691fb273d150110c:2100000",
+          "bindings": "All",
+          "tint": {
+            "r": 0.026,
+            "g": 1.04,
+            "b": 1.73,
+            "a": 1
+          },
+          "gain": 1,
+          "pan": {
+            "x": -2.8,
+            "y": 0
+          },
+          "continuousTime": true,
+          "main": "4c85f692f0e48ff4a9799d4e1e952e0c:2800000",
+          "mask": null,
+          "tintProperty": "_Tint",
+          "id": "94b16eff9d7849dc8920c3b1c9f46425",
+          "typeId": "uvfx.output.mesh",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        },
+        {
+          "start": {
+            "x": -2.64,
+            "y": 0.6,
+            "z": 0
+          },
+          "end": {
+            "x": 2.47,
+            "y": -0.6,
+            "z": 0
+          },
+          "amplitude": 0.48,
+          "frequency": 7.65,
+          "updates": 17,
+          "branchWidth": 0.72,
+          "seed": 319,
+          "variedBranches": true,
+          "hideLostTarget": true,
+          "id": "e360822a128748709ab2bd0076fd22b4",
+          "typeId": "uvfx.behavior.lightning",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        },
+        {
+          "steps": [
+            {
+              "kind": "ShaderFloat",
+              "space": "Local",
+              "axis": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+              },
+              "vector": {
+                "x": 1,
+                "y": 1,
+                "z": 1,
+                "w": 1
+              },
+              "amount": 1,
+              "cycles": 1,
+              "phase": 0,
+              "curve": {
+                "pre": "ClampForever",
+                "post": "ClampForever",
+                "keys": [
+                  [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0.064,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "gradient": {
+                "mode": "Blend",
+                "colors": [
+                  [
+                    0,
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                ],
+                "alphas": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              },
+              "property": "_Reveal",
+              "points": [
+                {
+                  "x": -1,
+                  "y": 0,
+                  "z": 0
+                },
+                {
+                  "x": 0,
+                  "y": 1,
+                  "z": 0
+                },
+                {
+                  "x": 1,
+                  "y": 0,
+                  "z": 0
+                }
+              ]
+            },
+            {
+              "kind": "ShaderFloat",
+              "space": "Local",
+              "axis": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+              },
+              "vector": {
+                "x": 1,
+                "y": 1,
+                "z": 1,
+                "w": 1
+              },
+              "amount": 1,
+              "cycles": 1,
+              "phase": 0,
+              "curve": {
+                "pre": "ClampForever",
+                "post": "ClampForever",
+                "keys": [
+                  [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0.8,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "gradient": {
+                "mode": "Blend",
+                "colors": [
+                  [
+                    0,
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                ],
+                "alphas": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              },
+              "property": "_Retreat",
+              "points": [
+                {
+                  "x": -1,
+                  "y": 0,
+                  "z": 0
+                },
+                {
+                  "x": 0,
+                  "y": 1,
+                  "z": 0
+                },
+                {
+                  "x": 1,
+                  "y": 0,
+                  "z": 0
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "key": "Width",
+              "target": "Width",
+              "multiplier": 3.773585,
+              "offset": 0,
+              "remap": false,
+              "outputRange": {
+                "x": 0,
+                "y": 1
+              },
+              "property": ""
+            },
+            {
+              "key": "NoiseAmplitude",
+              "target": "NoiseAmplitude",
+              "multiplier": 2.08333349,
+              "offset": 0,
+              "remap": false,
+              "outputRange": {
+                "x": 0,
+                "y": 1
+              },
+              "property": ""
+            },
+            {
+              "key": "BranchDensity",
+              "target": "BranchDensity",
+              "multiplier": 1,
+              "offset": 0,
+              "remap": false,
+              "outputRange": {
+                "x": 0,
+                "y": 1
+              },
+              "property": ""
+            },
+            {
+              "key": "UpdateRate",
+              "target": "UpdateRate",
+              "multiplier": 0.05882353,
+              "offset": 0,
+              "remap": false,
+              "outputRange": {
+                "x": 0,
+                "y": 1
+              },
+              "property": ""
+            }
+          ],
+          "id": "d9fd971faa9340febd57e499ce430053",
+          "typeId": "uvfx.behavior.motion",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        },
+        {
+          "opacity": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.024,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.12,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.148,
+                0.31,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.17,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.32,
+                0.87,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.34,
+                0.52,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.39,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.48,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.51,
+                0.21,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.54,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.68,
+                0.74,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.731,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.8,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "scale": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "dissolve": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.8,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "rotation": 0,
+          "id": "3eb2106a10744a819391c77bc042a2c5",
+          "typeId": "uvfx.behavior.envelope",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "3b1f2c03f4c247759ae1346bd2cebf4c",
+      "label": "引弧",
+      "group": "形体",
+      "enabled": true,
+      "mute": false,
+      "solo": false,
+      "start": 0,
+      "delay": 0,
+      "duration": 1.25,
+      "speed": 1,
+      "loop": false,
+      "loopCount": 1,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "modules": [
+        {
+          "shape": "Quad",
+          "radius": 1,
+          "width": 0.32,
+          "degrees": 145,
+          "fresnel": 0,
+          "taper": 1,
+          "segments": 64,
+          "sides": 12,
+          "rays": 9,
+          "height": 0.42,
+          "length": 0.42,
+          "turns": 2,
+          "padding": 0,
+          "pivot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "custom": null,
+          "pathKind": "Line",
+          "dynamicEndpoint": false,
+          "distanceUV": false,
+          "animateModifiers": false,
+          "profile": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "vertexColor": {
+            "mode": "Blend",
+            "colors": [
+              [
+                0,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            "alphas": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "modifiers": [],
+          "points": [
+            {
+              "x": -1,
+              "y": 0,
+              "z": 0
+            },
+            {
+              "x": 0,
+              "y": 0.35,
+              "z": 0
+            },
+            {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "material": "8b5c1268942360d4b89fe7eb36bea434:2100000",
+          "bindings": "All",
+          "tint": {
+            "r": 0.19,
+            "g": 1.7,
+            "b": 2.32,
+            "a": 1
+          },
+          "gain": 1,
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "continuousTime": false,
+          "main": null,
+          "mask": "dd6a4eb3bb8d1bc42b99a00c489edc98:2800000",
+          "tintProperty": "_Tint",
+          "id": "e8ee01e9c4a84666b6507409b38c5d3a",
+          "typeId": "uvfx.output.mesh",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        },
+        {
+          "steps": [
+            {
+              "kind": "PathStart",
+              "space": "Local",
+              "axis": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+              },
+              "vector": {
+                "x": 1,
+                "y": 1,
+                "z": 1,
+                "w": 1
+              },
+              "amount": 1,
+              "cycles": 1,
+              "phase": 0,
+              "curve": {
+                "pre": "ClampForever",
+                "post": "ClampForever",
+                "keys": [
+                  [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "gradient": {
+                "mode": "Blend",
+                "colors": [
+                  [
+                    0,
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                ],
+                "alphas": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              },
+              "property": "_Edge",
+              "points": [
+                {
+                  "x": -1,
+                  "y": 0,
+                  "z": 0
+                },
+                {
+                  "x": 0,
+                  "y": 1,
+                  "z": 0
+                },
+                {
+                  "x": 1,
+                  "y": 0,
+                  "z": 0
+                }
+              ]
+            },
+            {
+              "kind": "Pulse",
+              "space": "Local",
+              "axis": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+              },
+              "vector": {
+                "x": 1,
+                "y": 1,
+                "z": 1,
+                "w": 1
+              },
+              "amount": 0.2,
+              "cycles": 14,
+              "phase": 0,
+              "curve": {
+                "pre": "ClampForever",
+                "post": "ClampForever",
+                "keys": [
+                  [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "gradient": {
+                "mode": "Blend",
+                "colors": [
+                  [
+                    0,
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                ],
+                "alphas": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              },
+              "property": "_Edge",
+              "points": [
+                {
+                  "x": -1,
+                  "y": 0,
+                  "z": 0
+                },
+                {
+                  "x": 0,
+                  "y": 1,
+                  "z": 0
+                },
+                {
+                  "x": 1,
+                  "y": 0,
+                  "z": 0
+                }
+              ]
+            }
+          ],
+          "links": [],
+          "id": "fe3d83a2bca34592bb1d1a324cad8c02",
+          "typeId": "uvfx.behavior.motion",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        },
+        {
+          "opacity": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.012,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.8,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.88,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "scale": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "dissolve": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "rotation": 0,
+          "id": "8a36ea2c21f94a9b844b8352a253124e",
+          "typeId": "uvfx.behavior.envelope",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "abca2c7d90ea4288b6d22bdf4a87ef1e",
+      "label": "落点",
+      "group": "形体",
+      "enabled": true,
+      "mute": false,
+      "solo": false,
+      "start": 0,
+      "delay": 0,
+      "duration": 1.25,
+      "speed": 1,
+      "loop": false,
+      "loopCount": 1,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "modules": [
+        {
+          "shape": "Quad",
+          "radius": 1,
+          "width": 0.32,
+          "degrees": 145,
+          "fresnel": 0,
+          "taper": 1,
+          "segments": 64,
+          "sides": 12,
+          "rays": 9,
+          "height": 0.66,
+          "length": 0.66,
+          "turns": 2,
+          "padding": 0,
+          "pivot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "custom": null,
+          "pathKind": "Line",
+          "dynamicEndpoint": false,
+          "distanceUV": false,
+          "animateModifiers": false,
+          "profile": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "vertexColor": {
+            "mode": "Blend",
+            "colors": [
+              [
+                0,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            "alphas": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "modifiers": [],
+          "points": [
+            {
+              "x": -1,
+              "y": 0,
+              "z": 0
+            },
+            {
+              "x": 0,
+              "y": 0.35,
+              "z": 0
+            },
+            {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "material": "8b5c1268942360d4b89fe7eb36bea434:2100000",
+          "bindings": "All",
+          "tint": {
+            "r": 0.19,
+            "g": 1.71,
+            "b": 1.4,
+            "a": 1
+          },
+          "gain": 1,
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "continuousTime": false,
+          "main": null,
+          "mask": "dd6a4eb3bb8d1bc42b99a00c489edc98:2800000",
+          "tintProperty": "_Tint",
+          "id": "f88acf92d30a4ffcbf0816c2f436fc78",
+          "typeId": "uvfx.output.mesh",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        },
+        {
+          "steps": [
+            {
+              "kind": "PathEnd",
+              "space": "Local",
+              "axis": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+              },
+              "vector": {
+                "x": 1,
+                "y": 1,
+                "z": 1,
+                "w": 1
+              },
+              "amount": 1,
+              "cycles": 1,
+              "phase": 0,
+              "curve": {
+                "pre": "ClampForever",
+                "post": "ClampForever",
+                "keys": [
+                  [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "gradient": {
+                "mode": "Blend",
+                "colors": [
+                  [
+                    0,
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                ],
+                "alphas": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              },
+              "property": "_Edge",
+              "points": [
+                {
+                  "x": -1,
+                  "y": 0,
+                  "z": 0
+                },
+                {
+                  "x": 0,
+                  "y": 1,
+                  "z": 0
+                },
+                {
+                  "x": 1,
+                  "y": 0,
+                  "z": 0
+                }
+              ]
+            },
+            {
+              "kind": "Pulse",
+              "space": "Local",
+              "axis": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+              },
+              "vector": {
+                "x": 1,
+                "y": 1,
+                "z": 1,
+                "w": 1
+              },
+              "amount": 0.2,
+              "cycles": 14,
+              "phase": 0,
+              "curve": {
+                "pre": "ClampForever",
+                "post": "ClampForever",
+                "keys": [
+                  [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "gradient": {
+                "mode": "Blend",
+                "colors": [
+                  [
+                    0,
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                ],
+                "alphas": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              },
+              "property": "_Edge",
+              "points": [
+                {
+                  "x": -1,
+                  "y": 0,
+                  "z": 0
+                },
+                {
+                  "x": 0,
+                  "y": 1,
+                  "z": 0
+                },
+                {
+                  "x": 1,
+                  "y": 0,
+                  "z": 0
+                }
+              ]
+            }
+          ],
+          "links": [],
+          "id": "81aea451b1584758b3b6b4f21ab3b824",
+          "typeId": "uvfx.behavior.motion",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        },
+        {
+          "opacity": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.04,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.073,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.8,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.88,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "scale": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "dissolve": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "rotation": 0,
+          "id": "50b63937341b41f2a65c93e06ada3ca5",
+          "typeId": "uvfx.behavior.envelope",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "ed7012464f4b407fa74b902f32f075e2",
+      "label": "电弧飞星",
+      "group": "粒子",
+      "enabled": true,
+      "mute": false,
+      "solo": false,
+      "start": 0,
+      "delay": 0,
+      "duration": 1.25,
+      "speed": 1,
+      "loop": false,
+      "loopCount": 1,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 190
+      },
+      "modules": [
+        {
+          "nativeTemplate": null,
+          "stream": true,
+          "gravity": 0,
+          "orbitRadius": 0,
+          "orbitSpeed": 0,
+          "simulationSpace": "Local",
+          "renderMode": "Stretch",
+          "particleMesh": null,
+          "customData": false,
+          "textureSheet": false,
+          "customValue": {
+            "x": 1,
+            "y": 1,
+            "z": 1,
+            "w": 1
+          },
+          "columns": 1,
+          "rows": 1,
+          "count": 18,
+          "speed": 3.2,
+          "spread": 160,
+          "lifetime": 0.29,
+          "particleSize": 0.044,
+          "span": 0.16,
+          "material": "7fb2d9ba5f86c6a46be393126ec84f83:2100000",
+          "bindings": "All",
+          "tint": {
+            "r": 0.18,
+            "g": 2,
+            "b": 2.42,
+            "a": 1
+          },
+          "gain": 1,
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "continuousTime": false,
+          "main": null,
+          "mask": "546053cbf5a4e414ab3700c3a79c76f1:2800000",
+          "tintProperty": "_Tint",
+          "id": "1d0e46dc7ce14ef78b2d878a075e7e60",
+          "typeId": "uvfx.output.burst",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        },
+        {
+          "steps": [
+            {
+              "kind": "PathEnd",
+              "space": "Local",
+              "axis": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+              },
+              "vector": {
+                "x": 1,
+                "y": 1,
+                "z": 1,
+                "w": 1
+              },
+              "amount": 1,
+              "cycles": 1,
+              "phase": 0,
+              "curve": {
+                "pre": "ClampForever",
+                "post": "ClampForever",
+                "keys": [
+                  [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "gradient": {
+                "mode": "Blend",
+                "colors": [
+                  [
+                    0,
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                ],
+                "alphas": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              },
+              "property": "_Edge",
+              "points": [
+                {
+                  "x": -1,
+                  "y": 0,
+                  "z": 0
+                },
+                {
+                  "x": 0,
+                  "y": 1,
+                  "z": 0
+                },
+                {
+                  "x": 1,
+                  "y": 0,
+                  "z": 0
+                }
+              ]
+            }
+          ],
+          "links": [],
+          "id": "cf03c3b5dc4846aeb97bd4893a48a4d8",
+          "typeId": "uvfx.behavior.motion",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        },
+        {
+          "opacity": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.064,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.09,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.8,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "scale": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "dissolve": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "rotation": 0,
+          "id": "98bf390e416e43fbbe9f205f802703b8",
+          "typeId": "uvfx.behavior.envelope",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "4c85f692f0e48ff4a9799d4e1e952e0c:2800000",
+      "type": "Texture2D"
+    },
+    {
+      "id": "546053cbf5a4e414ab3700c3a79c76f1:2800000",
+      "type": "Texture2D"
+    },
+    {
+      "id": "7fb2d9ba5f86c6a46be393126ec84f83:2100000",
+      "type": "Material"
+    },
+    {
+      "id": "8b5c1268942360d4b89fe7eb36bea434:2100000",
+      "type": "Material"
+    },
+    {
+      "id": "dd6a4eb3bb8d1bc42b99a00c489edc98:2800000",
+      "type": "Texture2D"
+    },
+    {
+      "id": "ed199385733b6094691fb273d150110c:2100000",
+      "type": "Material"
+    }
+  ],
+  "qualitySettings": {
+    "policy": "InheritProject"
+  }
+}

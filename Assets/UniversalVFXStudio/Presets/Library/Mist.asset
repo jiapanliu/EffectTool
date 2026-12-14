@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bd40dfea13ad534291877ef67ba4c33, type: 3}
+  m_Name: Mist
+  m_EditorClassIdentifier: 
+  profileId: ba26f1f403dc4a06bd9db987d2047d11
+  schemaVersion: 1
+  revision: 1
+  mode: 1
+  duration: 1.2
+  defaults:
+    color: {r: 1, g: 1, b: 1, a: 1}
+    intensity: 1
+    size: 1
+    offset: {x: 0, y: 0, z: 0}
+    particles: 1
+  parameters: []
+  layers:
+  - id: 1fe3795e9f664d219c5a9e061f18e65d
+    label: Mist
+    enabled: 1
+    delay: 0
+    duration: 1.2
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 90}
+    modules:
+    - rid: 7764307175823900704
+  references:
+    version: 2
+    RefIds:
+    - rid: 7764307175823900704
+      type: {class: ParticleOutput, ns: UniversalVFXStudio, asm: UniversalVFXStudio.Runtime}
+      data:
+        id: 7db7e7a1bef74d7eb582f9494e5b7200
+        typeId: uvfx.output.burst
+        dataVersion: 1
+        enabled: 1
+        material: {fileID: 2100000, guid: 8b5c1268942360d4b89fe7eb36bea434, type: 2}
+        bindings: 31
+        tint: {r: 0.12, g: 0.62, b: 1, a: 0.22}
+        gain: 1
+        pan: {x: 0.15, y: 0.16}
+        main: {fileID: 2800000, guid: 4c85f692f0e48ff4a9799d4e1e952e0c, type: 3}
+        mask: {fileID: 2800000, guid: 4a4bcb043babc15478b070bff6b03d28, type: 3}
+        tintProperty: _Tint
+        nativeTemplate: {fileID: 0}
+        simulationSpace: 0
+        renderMode: 0
+        particleMesh: {fileID: 0}
+        customData: 0
+        textureSheet: 0
+        customValue: {x: 1, y: 1, z: 1, w: 1}
+        columns: 1
+        rows: 1
+        count: 12
+        speed: 0.75
+        spread: 85
+        lifetime: 1.15
+        particleSize: 0.75
+        span: 0.55

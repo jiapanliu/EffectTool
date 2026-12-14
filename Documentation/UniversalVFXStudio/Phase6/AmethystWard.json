@@ -1,0 +1,854 @@
+{
+  "schemaVersion": 1,
+  "effectId": "2df85720d0d146549d2d7edb02963f0a",
+  "globalSettings": {
+    "color": {
+      "r": 1,
+      "g": 1,
+      "b": 1,
+      "a": 1
+    },
+    "intensity": 1,
+    "size": 1,
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "particles": true
+  },
+  "timeline": {
+    "mode": "StartLoopEnd",
+    "duration": 3,
+    "startDuration": 0.375,
+    "endDuration": 0.625
+  },
+  "exposedParameters": [
+    {
+      "key": "Radius",
+      "unit": "m",
+      "description": "外壳和轨道半径",
+      "type": "Float",
+      "min": 0.5,
+      "max": 3,
+      "number": 1.42,
+      "color": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "vector": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "toggle": true
+    },
+    {
+      "key": "HitStrength",
+      "unit": "×",
+      "description": "新命中的波纹增益",
+      "type": "Float",
+      "min": 0,
+      "max": 3,
+      "number": 0.86,
+      "color": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "vector": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "toggle": true
+    },
+    {
+      "key": "BreakProgress",
+      "unit": "",
+      "description": "手动预溶解，破碎由 OnBreak 结束",
+      "type": "Float",
+      "min": 0,
+      "max": 1,
+      "number": 0,
+      "color": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "vector": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "toggle": true
+    }
+  ],
+  "layers": [
+    {
+      "id": "e089384e96af49f4b5e81e563bbac066",
+      "label": "紫晶 · 回响",
+      "group": "形体",
+      "enabled": true,
+      "mute": false,
+      "solo": false,
+      "start": 0,
+      "delay": 0,
+      "duration": 3,
+      "speed": 1,
+      "loop": false,
+      "loopCount": 1,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "modules": [
+        {
+          "shape": "Sphere",
+          "radius": 1.2,
+          "width": 0.32,
+          "degrees": 145,
+          "fresnel": 2.8,
+          "taper": 1,
+          "segments": 104,
+          "sides": 12,
+          "rays": 9,
+          "height": 2,
+          "length": 2,
+          "turns": 2,
+          "padding": 0,
+          "pivot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "custom": null,
+          "pathKind": "Line",
+          "dynamicEndpoint": false,
+          "distanceUV": false,
+          "animateModifiers": false,
+          "profile": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "vertexColor": {
+            "mode": "Blend",
+            "colors": [
+              [
+                0,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            "alphas": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "modifiers": [],
+          "points": [
+            {
+              "x": -1,
+              "y": 0,
+              "z": 0
+            },
+            {
+              "x": 0,
+              "y": 0.35,
+              "z": 0
+            },
+            {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "material": "75bd88672b79e954889f5f2228c7f2f9:2100000",
+          "bindings": "All",
+          "tint": {
+            "r": 0.38,
+            "g": 0.112,
+            "b": 1,
+            "a": 0.78
+          },
+          "gain": 1,
+          "pan": {
+            "x": -0.5,
+            "y": 0
+          },
+          "continuousTime": false,
+          "main": "50c0a2667930e3d4e9099c0584728894:2800000",
+          "mask": null,
+          "tintProperty": "_Tint",
+          "id": "5ca791f1558c483c9a5fc869133a8984",
+          "typeId": "uvfx.output.mesh",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        },
+        {
+          "steps": [],
+          "links": [
+            {
+              "key": "Radius",
+              "target": "Size",
+              "multiplier": 0.8333333,
+              "offset": 0,
+              "remap": false,
+              "outputRange": {
+                "x": 0,
+                "y": 1
+              },
+              "property": ""
+            },
+            {
+              "key": "HitStrength",
+              "target": "HitStrength",
+              "multiplier": 1,
+              "offset": 0,
+              "remap": false,
+              "outputRange": {
+                "x": 0,
+                "y": 1
+              },
+              "property": ""
+            },
+            {
+              "key": "BreakProgress",
+              "target": "Dissolve",
+              "multiplier": 1,
+              "offset": 0,
+              "remap": false,
+              "outputRange": {
+                "x": 0,
+                "y": 1
+              },
+              "property": ""
+            }
+          ],
+          "id": "b586583447fd4fc08b5b2a2a3580fe20",
+          "typeId": "uvfx.behavior.motion",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        },
+        {
+          "opacity": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.815,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "scale": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                0.16,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.086,
+                1.04,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.125,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.792,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1.15,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "dissolve": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.792,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.984,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "rotation": 0,
+          "id": "12310e8c17bc4b3bad7ad8f49a912841",
+          "typeId": "uvfx.behavior.envelope",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        },
+        {
+          "radius": 0.06,
+          "speed": 2.33,
+          "width": 0.061,
+          "duration": 0.85,
+          "intensity": 1.55,
+          "decay": 1.88,
+          "id": "813955f49da444a8859b296912fd6612",
+          "typeId": "uvfx.behavior.ripple",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        },
+        {
+          "dormant": false,
+          "rules": [
+            {
+              "trigger": "OnHit",
+              "filter": "",
+              "action": "Ripple",
+              "key": "Impact",
+              "value": 1,
+              "child": null
+            },
+            {
+              "trigger": "OnBreak",
+              "filter": "",
+              "action": "Finish",
+              "key": "Impact",
+              "value": 1,
+              "child": null
+            }
+          ],
+          "id": "988fd75cd41a4df68855ccc0ccb05386",
+          "typeId": "uvfx.behavior.events",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "c3234e91a0994efdad8d58c5e05fb972",
+      "label": "游光",
+      "group": "粒子",
+      "enabled": true,
+      "mute": false,
+      "solo": false,
+      "start": 0,
+      "delay": 0,
+      "duration": 3,
+      "speed": 1,
+      "loop": false,
+      "loopCount": 1,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 50,
+        "y": 7,
+        "z": -24
+      },
+      "modules": [
+        {
+          "nativeTemplate": null,
+          "stream": true,
+          "gravity": 0,
+          "orbitRadius": 1.22,
+          "orbitSpeed": -143,
+          "simulationSpace": "Local",
+          "renderMode": "Billboard",
+          "particleMesh": null,
+          "customData": true,
+          "textureSheet": false,
+          "customValue": {
+            "x": 1,
+            "y": 1,
+            "z": 1,
+            "w": 1
+          },
+          "columns": 1,
+          "rows": 1,
+          "count": 25,
+          "speed": 0,
+          "spread": 0,
+          "lifetime": 1.2,
+          "particleSize": 0.106,
+          "span": 0.12,
+          "material": "7fb2d9ba5f86c6a46be393126ec84f83:2100000",
+          "bindings": "All",
+          "tint": {
+            "r": 0.78,
+            "g": 0.57,
+            "b": 1.74,
+            "a": 1
+          },
+          "gain": 1,
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "continuousTime": false,
+          "main": null,
+          "mask": "546053cbf5a4e414ab3700c3a79c76f1:2800000",
+          "tintProperty": "_Tint",
+          "id": "18e561528f084c0290775100574f1012",
+          "typeId": "uvfx.output.burst",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        },
+        {
+          "steps": [],
+          "links": [
+            {
+              "key": "Radius",
+              "target": "Size",
+              "multiplier": 0.8333333,
+              "offset": 0,
+              "remap": false,
+              "outputRange": {
+                "x": 0,
+                "y": 1
+              },
+              "property": ""
+            }
+          ],
+          "id": "8791cbe30f8d4be6a229285b37c63411",
+          "typeId": "uvfx.behavior.motion",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        },
+        {
+          "opacity": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.125,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.792,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.96,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "scale": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "dissolve": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "rotation": 0,
+          "id": "c258a8d376f0451c8b497f7f4b19ed49",
+          "typeId": "uvfx.behavior.envelope",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "49a4c1eed06749338c9316d026a86e65",
+      "label": "崩解 · 碎晶",
+      "group": "粒子",
+      "enabled": true,
+      "mute": false,
+      "solo": false,
+      "start": 0,
+      "delay": 0,
+      "duration": 3,
+      "speed": 1,
+      "loop": false,
+      "loopCount": 1,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "modules": [
+        {
+          "nativeTemplate": null,
+          "stream": false,
+          "gravity": 0,
+          "orbitRadius": 0,
+          "orbitSpeed": 0,
+          "simulationSpace": "Local",
+          "renderMode": "Mesh",
+          "particleMesh": "204d87e0116371344b9fc42a7d908150:4300000",
+          "customData": false,
+          "textureSheet": false,
+          "customValue": {
+            "x": 1,
+            "y": 1,
+            "z": 1,
+            "w": 1
+          },
+          "columns": 1,
+          "rows": 1,
+          "count": 57,
+          "speed": 4.8,
+          "spread": 180,
+          "lifetime": 0.56,
+          "particleSize": 0.14,
+          "span": 1.7,
+          "material": "7fb2d9ba5f86c6a46be393126ec84f83:2100000",
+          "bindings": "All",
+          "tint": {
+            "r": 1.6,
+            "g": 0.62,
+            "b": 2.6,
+            "a": 1
+          },
+          "gain": 1,
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "continuousTime": false,
+          "main": null,
+          "mask": null,
+          "tintProperty": "_Tint",
+          "id": "ef3f2c8c241347698adee5088bfb2eb9",
+          "typeId": "uvfx.output.burst",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        },
+        {
+          "dormant": true,
+          "rules": [
+            {
+              "trigger": "OnBreak",
+              "filter": "",
+              "action": "Activate",
+              "key": "Impact",
+              "value": 1,
+              "child": null
+            }
+          ],
+          "id": "4a05a120cc344fac98c8d1fc0f8d6aa2",
+          "typeId": "uvfx.behavior.events",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        },
+        {
+          "opacity": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.085,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0.2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "scale": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "dissolve": {
+            "pre": "ClampForever",
+            "post": "ClampForever",
+            "keys": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "rotation": 0,
+          "id": "aa536024ad9b4def8bbac1be64fa9f72",
+          "typeId": "uvfx.behavior.envelope",
+          "label": "",
+          "dataVersion": 1,
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "204d87e0116371344b9fc42a7d908150:4300000",
+      "type": "Mesh"
+    },
+    {
+      "id": "50c0a2667930e3d4e9099c0584728894:2800000",
+      "type": "Texture2D"
+    },
+    {
+      "id": "546053cbf5a4e414ab3700c3a79c76f1:2800000",
+      "type": "Texture2D"
+    },
+    {
+      "id": "75bd88672b79e954889f5f2228c7f2f9:2100000",
+      "type": "Material"
+    },
+    {
+      "id": "7fb2d9ba5f86c6a46be393126ec84f83:2100000",
+      "type": "Material"
+    }
+  ],
+  "qualitySettings": {
+    "policy": "InheritProject"
+  }
+}

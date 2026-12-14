@@ -1,0 +1,10 @@
+{
+    "name": "UniversalVFXStudio.Automation.Editor",
+    "references": ["UniversalVFXStudio.Editor", "UniversalVFXStudio.Runtime"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false,
+    "defineConstraints": ["UVFX_HAS_JSON"],
+    "versionDefines": [
+        {"name":"com.unity.nuget.newtonsoft-json","expression":"3.0.0","define":"UVFX_HAS_JSON"}
+    ]
+}

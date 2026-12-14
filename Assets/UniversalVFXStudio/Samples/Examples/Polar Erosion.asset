@@ -1,0 +1,223 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bd40dfea13ad534291877ef67ba4c33, type: 3}
+  m_Name: Polar Erosion
+  m_EditorClassIdentifier: 
+  profileId: 6dc789147970409ebce82ec51b063818
+  schemaVersion: 1
+  revision: 2
+  mode: 1
+  duration: 2
+  defaults:
+    color: {r: 1, g: 1, b: 1, a: 1}
+    intensity: 1
+    size: 1
+    offset: {x: 0, y: 0, z: 0}
+    particles: 1
+  parameters: []
+  layers:
+  - id: 523f2fac89884c098e26aa8bf46483b0
+    label: Grid
+    enabled: 1
+    delay: 0
+    duration: 2
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    modules:
+    - rid: 7764307185085186073
+    - rid: 7764307185085186074
+  references:
+    version: 2
+    RefIds:
+    - rid: 7764307185085186073
+      type: {class: MeshOutput, ns: UniversalVFXStudio, asm: UniversalVFXStudio.Runtime}
+      data:
+        id: 9504bfc2bbea4fa497bac61f38825098
+        typeId: uvfx.output.mesh
+        dataVersion: 1
+        enabled: 1
+        material: {fileID: 2100000, guid: 26f830d3202cf9e4799e55dd4b28938a, type: 2}
+        bindings: 31
+        tint: {r: 1, g: 1, b: 1, a: 1}
+        gain: 2
+        pan: {x: 0.5, y: 0}
+        main: {fileID: 2800000, guid: 50c0a2667930e3d4e9099c0584728894, type: 3}
+        mask: {fileID: 0}
+        tintProperty: _Tint
+        shape: 11
+        radius: 0.96
+        width: 0.22
+        degrees: 162
+        fresnel: 0
+        taper: 1
+        segments: 48
+        sides: 12
+        rays: 9
+        height: 1.7
+        length: 2.25
+        turns: 2
+        padding: 0
+        pivot: {x: 0, y: 0, z: 0}
+        custom: {fileID: 0}
+        pathKind: 0
+        dynamicEndpoint: 0
+        distanceUV: 0
+        animateModifiers: 0
+        profile:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        vertexColor:
+          serializedVersion: 2
+          key0: {r: 1, g: 1, b: 1, a: 1}
+          key1: {r: 1, g: 1, b: 1, a: 1}
+          key2: {r: 0, g: 0, b: 0, a: 0}
+          key3: {r: 0, g: 0, b: 0, a: 0}
+          key4: {r: 0, g: 0, b: 0, a: 0}
+          key5: {r: 0, g: 0, b: 0, a: 0}
+          key6: {r: 0, g: 0, b: 0, a: 0}
+          key7: {r: 0, g: 0, b: 0, a: 0}
+          ctime0: 0
+          ctime1: 65535
+          ctime2: 0
+          ctime3: 0
+          ctime4: 0
+          ctime5: 0
+          ctime6: 0
+          ctime7: 0
+          atime0: 0
+          atime1: 65535
+          atime2: 0
+          atime3: 0
+          atime4: 0
+          atime5: 0
+          atime6: 0
+          atime7: 0
+          m_Mode: 0
+          m_ColorSpace: -1
+          m_NumColorKeys: 2
+          m_NumAlphaKeys: 2
+        modifiers: []
+        points:
+        - {x: -1, y: -0.32, z: 0}
+        - {x: -0.38, y: 0.44, z: 0}
+        - {x: 0.38, y: -0.44, z: 0}
+        - {x: 1, y: 0.32, z: 0}
+    - rid: 7764307185085186074
+      type: {class: Envelope, ns: UniversalVFXStudio, asm: UniversalVFXStudio.Runtime}
+      data:
+        id: d2994345935a429198b473eddfc25f22
+        typeId: uvfx.behavior.envelope
+        dataVersion: 1
+        enabled: 1
+        opacity:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        scale:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        dissolve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        rotation: 0

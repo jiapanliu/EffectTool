@@ -1,0 +1,1580 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bd40dfea13ad534291877ef67ba4c33, type: 3}
+  m_Name: StormCircuit
+  m_EditorClassIdentifier: 
+  profileId: b8b37dc2a0824aad89ac7b4fdb0104f4
+  schemaVersion: 1
+  revision: 3
+  mode: 2
+  startDuration: 0.125
+  endDuration: 0.25
+  duration: 1.25
+  defaults:
+    color: {r: 1, g: 1, b: 1, a: 1}
+    intensity: 1
+    size: 1
+    offset: {x: 0, y: 0, z: 0}
+    particles: 1
+  parameters:
+  - key: Width
+    unit: m
+    description: "\u4E3B\u5E72\u5305\u7EDC\u5BBD\u5EA6"
+    type: 0
+    min: 0.05
+    max: 0.48
+    number: 0.355
+    color: {r: 1, g: 1, b: 1, a: 1}
+    vector: {x: 0, y: 0, z: 0}
+    toggle: 1
+  - key: NoiseAmplitude
+    unit: m
+    description: "\u8DEF\u5F84\u6A2A\u5411\u8D77\u4F0F"
+    type: 0
+    min: 0
+    max: 0.95
+    number: 0.48
+    color: {r: 1, g: 1, b: 1, a: 1}
+    vector: {x: 0, y: 0, z: 0}
+    toggle: 1
+  - key: BranchDensity
+    unit: 
+    description: "\u4FA7\u679D\u6BD4\u4F8B"
+    type: 0
+    min: 0
+    max: 1
+    number: 0.72
+    color: {r: 1, g: 1, b: 1, a: 1}
+    vector: {x: 0, y: 0, z: 0}
+    toggle: 1
+  - key: UpdateRate
+    unit: Hz
+    description: "\u5F62\u72B6\u91CD\u91C7\u6837\u9891\u7387"
+    type: 0
+    min: 1
+    max: 50
+    number: 23
+    color: {r: 1, g: 1, b: 1, a: 1}
+    vector: {x: 0, y: 0, z: 0}
+    toggle: 1
+  layers:
+  - id: 9bf8317b4e774dce8c0c518ded67f792
+    label: "\u6E38\u7535 \xB7 \u4E3B\u8109\u4E0E\u5206\u652F"
+    group: "\u5F62\u4F53"
+    enabled: 1
+    mute: 0
+    solo: 0
+    start: 0
+    delay: 0
+    duration: 1.25
+    speed: 1
+    loop: 0
+    loopCount: 1
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    modules:
+    - rid: 7764307189000831829
+    - rid: 7764307189000831830
+    - rid: 7764307189000831831
+    - rid: 7764307189000831832
+  - id: 3b1f2c03f4c247759ae1346bd2cebf4c
+    label: "\u5F15\u5F27"
+    group: "\u5F62\u4F53"
+    enabled: 1
+    mute: 0
+    solo: 0
+    start: 0
+    delay: 0
+    duration: 1.25
+    speed: 1
+    loop: 0
+    loopCount: 1
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    modules:
+    - rid: 7764307189000831833
+    - rid: 7764307189000831834
+    - rid: 7764307189000831835
+  - id: abca2c7d90ea4288b6d22bdf4a87ef1e
+    label: "\u843D\u70B9"
+    group: "\u5F62\u4F53"
+    enabled: 1
+    mute: 0
+    solo: 0
+    start: 0
+    delay: 0
+    duration: 1.25
+    speed: 1
+    loop: 0
+    loopCount: 1
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    modules:
+    - rid: 7764307189000831836
+    - rid: 7764307189000831837
+    - rid: 7764307189000831838
+  - id: ed7012464f4b407fa74b902f32f075e2
+    label: "\u7535\u5F27\u98DE\u661F"
+    group: "\u7C92\u5B50"
+    enabled: 1
+    mute: 0
+    solo: 0
+    start: 0
+    delay: 0
+    duration: 1.25
+    speed: 1
+    loop: 0
+    loopCount: 1
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 190}
+    modules:
+    - rid: 7764307189000831839
+    - rid: 7764307189000831840
+    - rid: 7764307189000831841
+  references:
+    version: 2
+    RefIds:
+    - rid: 7764307189000831829
+      type: {class: MeshOutput, ns: UniversalVFXStudio, asm: UniversalVFXStudio.Runtime}
+      data:
+        id: 94b16eff9d7849dc8920c3b1c9f46425
+        typeId: uvfx.output.mesh
+        label: 
+        dataVersion: 1
+        enabled: 1
+        material: {fileID: 2100000, guid: ed199385733b6094691fb273d150110c, type: 2}
+        bindings: 31
+        tint: {r: 0.026, g: 1.04, b: 1.73, a: 1}
+        gain: 1
+        pan: {x: -2.8, y: 0}
+        continuousTime: 1
+        main: {fileID: 2800000, guid: 4c85f692f0e48ff4a9799d4e1e952e0c, type: 3}
+        mask: {fileID: 0}
+        tintProperty: _Tint
+        shape: 13
+        radius: 1.33
+        width: 0.265
+        degrees: 145
+        fresnel: 0
+        taper: 1
+        segments: 128
+        sides: 12
+        rays: 14
+        height: 2
+        length: 2
+        turns: 2
+        padding: 0
+        pivot: {x: 0, y: 0, z: 0}
+        custom: {fileID: 0}
+        pathKind: 0
+        dynamicEndpoint: 0
+        distanceUV: 0
+        animateModifiers: 0
+        profile:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0.68
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.23
+            value: 1.1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.58
+            value: 0.81
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.77
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 0.37
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        vertexColor:
+          serializedVersion: 2
+          key0: {r: 1, g: 1, b: 1, a: 1}
+          key1: {r: 1, g: 1, b: 1, a: 1}
+          key2: {r: 0, g: 0, b: 0, a: 0}
+          key3: {r: 0, g: 0, b: 0, a: 0}
+          key4: {r: 0, g: 0, b: 0, a: 0}
+          key5: {r: 0, g: 0, b: 0, a: 0}
+          key6: {r: 0, g: 0, b: 0, a: 0}
+          key7: {r: 0, g: 0, b: 0, a: 0}
+          ctime0: 0
+          ctime1: 65535
+          ctime2: 0
+          ctime3: 0
+          ctime4: 0
+          ctime5: 0
+          ctime6: 0
+          ctime7: 0
+          atime0: 0
+          atime1: 65535
+          atime2: 0
+          atime3: 0
+          atime4: 0
+          atime5: 0
+          atime6: 0
+          atime7: 0
+          m_Mode: 0
+          m_ColorSpace: -1
+          m_NumColorKeys: 2
+          m_NumAlphaKeys: 2
+        modifiers: []
+        points:
+        - {x: -1, y: 0, z: 0}
+        - {x: 0, y: 0.35, z: 0}
+        - {x: 1, y: 0, z: 0}
+    - rid: 7764307189000831830
+      type: {class: Lightning, ns: UniversalVFXStudio, asm: UniversalVFXStudio.Runtime}
+      data:
+        id: e360822a128748709ab2bd0076fd22b4
+        typeId: uvfx.behavior.lightning
+        label: 
+        dataVersion: 1
+        enabled: 1
+        start: {x: -2.64, y: 0.6, z: 0}
+        end: {x: 2.47, y: -0.6, z: 0}
+        amplitude: 0.48
+        frequency: 7.65
+        updates: 17
+        branchWidth: 0.72
+        seed: 319
+        variedBranches: 1
+        hideLostTarget: 1
+    - rid: 7764307189000831831
+      type: {class: LayerMotion, ns: UniversalVFXStudio, asm: UniversalVFXStudio.Runtime}
+      data:
+        id: d9fd971faa9340febd57e499ce430053
+        typeId: uvfx.behavior.motion
+        label: 
+        dataVersion: 1
+        enabled: 1
+        steps:
+        - kind: 11
+          space: 0
+          axis: {x: 0, y: 1, z: 0}
+          vector: {x: 1, y: 1, z: 1, w: 1}
+          amount: 1
+          cycles: 1
+          phase: 0
+          curve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 0
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 0.064
+              value: 1
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 1
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          gradient:
+            serializedVersion: 2
+            key0: {r: 1, g: 1, b: 1, a: 1}
+            key1: {r: 1, g: 1, b: 1, a: 1}
+            key2: {r: 0, g: 0, b: 0, a: 0}
+            key3: {r: 0, g: 0, b: 0, a: 0}
+            key4: {r: 0, g: 0, b: 0, a: 0}
+            key5: {r: 0, g: 0, b: 0, a: 0}
+            key6: {r: 0, g: 0, b: 0, a: 0}
+            key7: {r: 0, g: 0, b: 0, a: 0}
+            ctime0: 0
+            ctime1: 65535
+            ctime2: 0
+            ctime3: 0
+            ctime4: 0
+            ctime5: 0
+            ctime6: 0
+            ctime7: 0
+            atime0: 0
+            atime1: 65535
+            atime2: 0
+            atime3: 0
+            atime4: 0
+            atime5: 0
+            atime6: 0
+            atime7: 0
+            m_Mode: 0
+            m_ColorSpace: -1
+            m_NumColorKeys: 2
+            m_NumAlphaKeys: 2
+          property: _Reveal
+          points:
+          - {x: -1, y: 0, z: 0}
+          - {x: 0, y: 1, z: 0}
+          - {x: 1, y: 0, z: 0}
+        - kind: 11
+          space: 0
+          axis: {x: 0, y: 1, z: 0}
+          vector: {x: 1, y: 1, z: 1, w: 1}
+          amount: 1
+          cycles: 1
+          phase: 0
+          curve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 0
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 0.8
+              value: 0
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 1
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          gradient:
+            serializedVersion: 2
+            key0: {r: 1, g: 1, b: 1, a: 1}
+            key1: {r: 1, g: 1, b: 1, a: 1}
+            key2: {r: 0, g: 0, b: 0, a: 0}
+            key3: {r: 0, g: 0, b: 0, a: 0}
+            key4: {r: 0, g: 0, b: 0, a: 0}
+            key5: {r: 0, g: 0, b: 0, a: 0}
+            key6: {r: 0, g: 0, b: 0, a: 0}
+            key7: {r: 0, g: 0, b: 0, a: 0}
+            ctime0: 0
+            ctime1: 65535
+            ctime2: 0
+            ctime3: 0
+            ctime4: 0
+            ctime5: 0
+            ctime6: 0
+            ctime7: 0
+            atime0: 0
+            atime1: 65535
+            atime2: 0
+            atime3: 0
+            atime4: 0
+            atime5: 0
+            atime6: 0
+            atime7: 0
+            m_Mode: 0
+            m_ColorSpace: -1
+            m_NumColorKeys: 2
+            m_NumAlphaKeys: 2
+          property: _Retreat
+          points:
+          - {x: -1, y: 0, z: 0}
+          - {x: 0, y: 1, z: 0}
+          - {x: 1, y: 0, z: 0}
+        links:
+        - key: Width
+          target: 8
+          multiplier: 3.773585
+          offset: 0
+          remap: 0
+          outputRange: {x: 0, y: 1}
+          property: 
+        - key: NoiseAmplitude
+          target: 14
+          multiplier: 2.0833335
+          offset: 0
+          remap: 0
+          outputRange: {x: 0, y: 1}
+          property: 
+        - key: BranchDensity
+          target: 15
+          multiplier: 1
+          offset: 0
+          remap: 0
+          outputRange: {x: 0, y: 1}
+          property: 
+        - key: UpdateRate
+          target: 16
+          multiplier: 0.05882353
+          offset: 0
+          remap: 0
+          outputRange: {x: 0, y: 1}
+          property: 
+    - rid: 7764307189000831832
+      type: {class: Envelope, ns: UniversalVFXStudio, asm: UniversalVFXStudio.Runtime}
+      data:
+        id: 3eb2106a10744a819391c77bc042a2c5
+        typeId: uvfx.behavior.envelope
+        label: 
+        dataVersion: 1
+        enabled: 1
+        opacity:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.024
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.12
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.148
+            value: 0.31
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.17
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.32
+            value: 0.87
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.34
+            value: 0.52
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.39
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.48
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.51
+            value: 0.21
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.54
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.68
+            value: 0.74
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.731
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.8
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        scale:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        dissolve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.8
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        rotation: 0
+    - rid: 7764307189000831833
+      type: {class: MeshOutput, ns: UniversalVFXStudio, asm: UniversalVFXStudio.Runtime}
+      data:
+        id: e8ee01e9c4a84666b6507409b38c5d3a
+        typeId: uvfx.output.mesh
+        label: 
+        dataVersion: 1
+        enabled: 1
+        material: {fileID: 2100000, guid: 8b5c1268942360d4b89fe7eb36bea434, type: 2}
+        bindings: 31
+        tint: {r: 0.19, g: 1.7, b: 2.32, a: 1}
+        gain: 1
+        pan: {x: 0, y: 0}
+        continuousTime: 0
+        main: {fileID: 0}
+        mask: {fileID: 2800000, guid: dd6a4eb3bb8d1bc42b99a00c489edc98, type: 3}
+        tintProperty: _Tint
+        shape: 4
+        radius: 1
+        width: 0.32
+        degrees: 145
+        fresnel: 0
+        taper: 1
+        segments: 64
+        sides: 12
+        rays: 9
+        height: 0.42
+        length: 0.42
+        turns: 2
+        padding: 0
+        pivot: {x: 0, y: 0, z: 0}
+        custom: {fileID: 0}
+        pathKind: 0
+        dynamicEndpoint: 0
+        distanceUV: 0
+        animateModifiers: 0
+        profile:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        vertexColor:
+          serializedVersion: 2
+          key0: {r: 1, g: 1, b: 1, a: 1}
+          key1: {r: 1, g: 1, b: 1, a: 1}
+          key2: {r: 0, g: 0, b: 0, a: 0}
+          key3: {r: 0, g: 0, b: 0, a: 0}
+          key4: {r: 0, g: 0, b: 0, a: 0}
+          key5: {r: 0, g: 0, b: 0, a: 0}
+          key6: {r: 0, g: 0, b: 0, a: 0}
+          key7: {r: 0, g: 0, b: 0, a: 0}
+          ctime0: 0
+          ctime1: 65535
+          ctime2: 0
+          ctime3: 0
+          ctime4: 0
+          ctime5: 0
+          ctime6: 0
+          ctime7: 0
+          atime0: 0
+          atime1: 65535
+          atime2: 0
+          atime3: 0
+          atime4: 0
+          atime5: 0
+          atime6: 0
+          atime7: 0
+          m_Mode: 0
+          m_ColorSpace: -1
+          m_NumColorKeys: 2
+          m_NumAlphaKeys: 2
+        modifiers: []
+        points:
+        - {x: -1, y: 0, z: 0}
+        - {x: 0, y: 0.35, z: 0}
+        - {x: 1, y: 0, z: 0}
+    - rid: 7764307189000831834
+      type: {class: LayerMotion, ns: UniversalVFXStudio, asm: UniversalVFXStudio.Runtime}
+      data:
+        id: fe3d83a2bca34592bb1d1a324cad8c02
+        typeId: uvfx.behavior.motion
+        label: 
+        dataVersion: 1
+        enabled: 1
+        steps:
+        - kind: 16
+          space: 0
+          axis: {x: 0, y: 1, z: 0}
+          vector: {x: 1, y: 1, z: 1, w: 1}
+          amount: 1
+          cycles: 1
+          phase: 0
+          curve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 0
+              inSlope: 0
+              outSlope: 1
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 1
+              inSlope: 1
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          gradient:
+            serializedVersion: 2
+            key0: {r: 1, g: 1, b: 1, a: 1}
+            key1: {r: 1, g: 1, b: 1, a: 1}
+            key2: {r: 0, g: 0, b: 0, a: 0}
+            key3: {r: 0, g: 0, b: 0, a: 0}
+            key4: {r: 0, g: 0, b: 0, a: 0}
+            key5: {r: 0, g: 0, b: 0, a: 0}
+            key6: {r: 0, g: 0, b: 0, a: 0}
+            key7: {r: 0, g: 0, b: 0, a: 0}
+            ctime0: 0
+            ctime1: 65535
+            ctime2: 0
+            ctime3: 0
+            ctime4: 0
+            ctime5: 0
+            ctime6: 0
+            ctime7: 0
+            atime0: 0
+            atime1: 65535
+            atime2: 0
+            atime3: 0
+            atime4: 0
+            atime5: 0
+            atime6: 0
+            atime7: 0
+            m_Mode: 0
+            m_ColorSpace: -1
+            m_NumColorKeys: 2
+            m_NumAlphaKeys: 2
+          property: _Edge
+          points:
+          - {x: -1, y: 0, z: 0}
+          - {x: 0, y: 1, z: 0}
+          - {x: 1, y: 0, z: 0}
+        - kind: 9
+          space: 0
+          axis: {x: 0, y: 1, z: 0}
+          vector: {x: 1, y: 1, z: 1, w: 1}
+          amount: 0.2
+          cycles: 14
+          phase: 0
+          curve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 0
+              inSlope: 0
+              outSlope: 1
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 1
+              inSlope: 1
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          gradient:
+            serializedVersion: 2
+            key0: {r: 1, g: 1, b: 1, a: 1}
+            key1: {r: 1, g: 1, b: 1, a: 1}
+            key2: {r: 0, g: 0, b: 0, a: 0}
+            key3: {r: 0, g: 0, b: 0, a: 0}
+            key4: {r: 0, g: 0, b: 0, a: 0}
+            key5: {r: 0, g: 0, b: 0, a: 0}
+            key6: {r: 0, g: 0, b: 0, a: 0}
+            key7: {r: 0, g: 0, b: 0, a: 0}
+            ctime0: 0
+            ctime1: 65535
+            ctime2: 0
+            ctime3: 0
+            ctime4: 0
+            ctime5: 0
+            ctime6: 0
+            ctime7: 0
+            atime0: 0
+            atime1: 65535
+            atime2: 0
+            atime3: 0
+            atime4: 0
+            atime5: 0
+            atime6: 0
+            atime7: 0
+            m_Mode: 0
+            m_ColorSpace: -1
+            m_NumColorKeys: 2
+            m_NumAlphaKeys: 2
+          property: _Edge
+          points:
+          - {x: -1, y: 0, z: 0}
+          - {x: 0, y: 1, z: 0}
+          - {x: 1, y: 0, z: 0}
+        links: []
+    - rid: 7764307189000831835
+      type: {class: Envelope, ns: UniversalVFXStudio, asm: UniversalVFXStudio.Runtime}
+      data:
+        id: 8a36ea2c21f94a9b844b8352a253124e
+        typeId: uvfx.behavior.envelope
+        label: 
+        dataVersion: 1
+        enabled: 1
+        opacity:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.012
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.8
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.88
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        scale:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        dissolve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        rotation: 0
+    - rid: 7764307189000831836
+      type: {class: MeshOutput, ns: UniversalVFXStudio, asm: UniversalVFXStudio.Runtime}
+      data:
+        id: f88acf92d30a4ffcbf0816c2f436fc78
+        typeId: uvfx.output.mesh
+        label: 
+        dataVersion: 1
+        enabled: 1
+        material: {fileID: 2100000, guid: 8b5c1268942360d4b89fe7eb36bea434, type: 2}
+        bindings: 31
+        tint: {r: 0.19, g: 1.71, b: 1.4, a: 1}
+        gain: 1
+        pan: {x: 0, y: 0}
+        continuousTime: 0
+        main: {fileID: 0}
+        mask: {fileID: 2800000, guid: dd6a4eb3bb8d1bc42b99a00c489edc98, type: 3}
+        tintProperty: _Tint
+        shape: 4
+        radius: 1
+        width: 0.32
+        degrees: 145
+        fresnel: 0
+        taper: 1
+        segments: 64
+        sides: 12
+        rays: 9
+        height: 0.66
+        length: 0.66
+        turns: 2
+        padding: 0
+        pivot: {x: 0, y: 0, z: 0}
+        custom: {fileID: 0}
+        pathKind: 0
+        dynamicEndpoint: 0
+        distanceUV: 0
+        animateModifiers: 0
+        profile:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        vertexColor:
+          serializedVersion: 2
+          key0: {r: 1, g: 1, b: 1, a: 1}
+          key1: {r: 1, g: 1, b: 1, a: 1}
+          key2: {r: 0, g: 0, b: 0, a: 0}
+          key3: {r: 0, g: 0, b: 0, a: 0}
+          key4: {r: 0, g: 0, b: 0, a: 0}
+          key5: {r: 0, g: 0, b: 0, a: 0}
+          key6: {r: 0, g: 0, b: 0, a: 0}
+          key7: {r: 0, g: 0, b: 0, a: 0}
+          ctime0: 0
+          ctime1: 65535
+          ctime2: 0
+          ctime3: 0
+          ctime4: 0
+          ctime5: 0
+          ctime6: 0
+          ctime7: 0
+          atime0: 0
+          atime1: 65535
+          atime2: 0
+          atime3: 0
+          atime4: 0
+          atime5: 0
+          atime6: 0
+          atime7: 0
+          m_Mode: 0
+          m_ColorSpace: -1
+          m_NumColorKeys: 2
+          m_NumAlphaKeys: 2
+        modifiers: []
+        points:
+        - {x: -1, y: 0, z: 0}
+        - {x: 0, y: 0.35, z: 0}
+        - {x: 1, y: 0, z: 0}
+    - rid: 7764307189000831837
+      type: {class: LayerMotion, ns: UniversalVFXStudio, asm: UniversalVFXStudio.Runtime}
+      data:
+        id: 81aea451b1584758b3b6b4f21ab3b824
+        typeId: uvfx.behavior.motion
+        label: 
+        dataVersion: 1
+        enabled: 1
+        steps:
+        - kind: 17
+          space: 0
+          axis: {x: 0, y: 1, z: 0}
+          vector: {x: 1, y: 1, z: 1, w: 1}
+          amount: 1
+          cycles: 1
+          phase: 0
+          curve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 0
+              inSlope: 0
+              outSlope: 1
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 1
+              inSlope: 1
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          gradient:
+            serializedVersion: 2
+            key0: {r: 1, g: 1, b: 1, a: 1}
+            key1: {r: 1, g: 1, b: 1, a: 1}
+            key2: {r: 0, g: 0, b: 0, a: 0}
+            key3: {r: 0, g: 0, b: 0, a: 0}
+            key4: {r: 0, g: 0, b: 0, a: 0}
+            key5: {r: 0, g: 0, b: 0, a: 0}
+            key6: {r: 0, g: 0, b: 0, a: 0}
+            key7: {r: 0, g: 0, b: 0, a: 0}
+            ctime0: 0
+            ctime1: 65535
+            ctime2: 0
+            ctime3: 0
+            ctime4: 0
+            ctime5: 0
+            ctime6: 0
+            ctime7: 0
+            atime0: 0
+            atime1: 65535
+            atime2: 0
+            atime3: 0
+            atime4: 0
+            atime5: 0
+            atime6: 0
+            atime7: 0
+            m_Mode: 0
+            m_ColorSpace: -1
+            m_NumColorKeys: 2
+            m_NumAlphaKeys: 2
+          property: _Edge
+          points:
+          - {x: -1, y: 0, z: 0}
+          - {x: 0, y: 1, z: 0}
+          - {x: 1, y: 0, z: 0}
+        - kind: 9
+          space: 0
+          axis: {x: 0, y: 1, z: 0}
+          vector: {x: 1, y: 1, z: 1, w: 1}
+          amount: 0.2
+          cycles: 14
+          phase: 0
+          curve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 0
+              inSlope: 0
+              outSlope: 1
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 1
+              inSlope: 1
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          gradient:
+            serializedVersion: 2
+            key0: {r: 1, g: 1, b: 1, a: 1}
+            key1: {r: 1, g: 1, b: 1, a: 1}
+            key2: {r: 0, g: 0, b: 0, a: 0}
+            key3: {r: 0, g: 0, b: 0, a: 0}
+            key4: {r: 0, g: 0, b: 0, a: 0}
+            key5: {r: 0, g: 0, b: 0, a: 0}
+            key6: {r: 0, g: 0, b: 0, a: 0}
+            key7: {r: 0, g: 0, b: 0, a: 0}
+            ctime0: 0
+            ctime1: 65535
+            ctime2: 0
+            ctime3: 0
+            ctime4: 0
+            ctime5: 0
+            ctime6: 0
+            ctime7: 0
+            atime0: 0
+            atime1: 65535
+            atime2: 0
+            atime3: 0
+            atime4: 0
+            atime5: 0
+            atime6: 0
+            atime7: 0
+            m_Mode: 0
+            m_ColorSpace: -1
+            m_NumColorKeys: 2
+            m_NumAlphaKeys: 2
+          property: _Edge
+          points:
+          - {x: -1, y: 0, z: 0}
+          - {x: 0, y: 1, z: 0}
+          - {x: 1, y: 0, z: 0}
+        links: []
+    - rid: 7764307189000831838
+      type: {class: Envelope, ns: UniversalVFXStudio, asm: UniversalVFXStudio.Runtime}
+      data:
+        id: 50b63937341b41f2a65c93e06ada3ca5
+        typeId: uvfx.behavior.envelope
+        label: 
+        dataVersion: 1
+        enabled: 1
+        opacity:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.04
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.073
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.8
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.88
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        scale:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        dissolve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        rotation: 0
+    - rid: 7764307189000831839
+      type: {class: ParticleOutput, ns: UniversalVFXStudio, asm: UniversalVFXStudio.Runtime}
+      data:
+        id: 1d0e46dc7ce14ef78b2d878a075e7e60
+        typeId: uvfx.output.burst
+        label: 
+        dataVersion: 1
+        enabled: 1
+        material: {fileID: 2100000, guid: 7fb2d9ba5f86c6a46be393126ec84f83, type: 2}
+        bindings: 31
+        tint: {r: 0.18, g: 2, b: 2.42, a: 1}
+        gain: 1
+        pan: {x: 0, y: 0}
+        continuousTime: 0
+        main: {fileID: 0}
+        mask: {fileID: 2800000, guid: 546053cbf5a4e414ab3700c3a79c76f1, type: 3}
+        tintProperty: _Tint
+        nativeTemplate: {fileID: 0}
+        stream: 1
+        gravity: 0
+        orbitRadius: 0
+        orbitSpeed: 0
+        simulationSpace: 0
+        renderMode: 1
+        particleMesh: {fileID: 0}
+        customData: 0
+        textureSheet: 0
+        customValue: {x: 1, y: 1, z: 1, w: 1}
+        columns: 1
+        rows: 1
+        count: 18
+        speed: 3.2
+        spread: 160
+        lifetime: 0.29
+        particleSize: 0.044
+        span: 0.16
+    - rid: 7764307189000831840
+      type: {class: LayerMotion, ns: UniversalVFXStudio, asm: UniversalVFXStudio.Runtime}
+      data:
+        id: cf03c3b5dc4846aeb97bd4893a48a4d8
+        typeId: uvfx.behavior.motion
+        label: 
+        dataVersion: 1
+        enabled: 1
+        steps:
+        - kind: 17
+          space: 0
+          axis: {x: 0, y: 1, z: 0}
+          vector: {x: 1, y: 1, z: 1, w: 1}
+          amount: 1
+          cycles: 1
+          phase: 0
+          curve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 0
+              inSlope: 0
+              outSlope: 1
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 1
+              inSlope: 1
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          gradient:
+            serializedVersion: 2
+            key0: {r: 1, g: 1, b: 1, a: 1}
+            key1: {r: 1, g: 1, b: 1, a: 1}
+            key2: {r: 0, g: 0, b: 0, a: 0}
+            key3: {r: 0, g: 0, b: 0, a: 0}
+            key4: {r: 0, g: 0, b: 0, a: 0}
+            key5: {r: 0, g: 0, b: 0, a: 0}
+            key6: {r: 0, g: 0, b: 0, a: 0}
+            key7: {r: 0, g: 0, b: 0, a: 0}
+            ctime0: 0
+            ctime1: 65535
+            ctime2: 0
+            ctime3: 0
+            ctime4: 0
+            ctime5: 0
+            ctime6: 0
+            ctime7: 0
+            atime0: 0
+            atime1: 65535
+            atime2: 0
+            atime3: 0
+            atime4: 0
+            atime5: 0
+            atime6: 0
+            atime7: 0
+            m_Mode: 0
+            m_ColorSpace: -1
+            m_NumColorKeys: 2
+            m_NumAlphaKeys: 2
+          property: _Edge
+          points:
+          - {x: -1, y: 0, z: 0}
+          - {x: 0, y: 1, z: 0}
+          - {x: 1, y: 0, z: 0}
+        links: []
+    - rid: 7764307189000831841
+      type: {class: Envelope, ns: UniversalVFXStudio, asm: UniversalVFXStudio.Runtime}
+      data:
+        id: 98bf390e416e43fbbe9f205f802703b8
+        typeId: uvfx.behavior.envelope
+        label: 
+        dataVersion: 1
+        enabled: 1
+        opacity:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.064
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.09
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.8
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        scale:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        dissolve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        rotation: 0

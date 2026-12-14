@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "effectId": "b75451f7cdc6453b84838edf78696812",
+  "globalSettings": {
+    "intensity": 1,
+    "size": 1
+  },
+  "timeline": {
+    "mode": "OneShot",
+    "duration": 0.8,
+    "startDuration": 0.15,
+    "endDuration": 0.2
+  },
+  "exposedParameters": [],
+  "layers": [
+    {
+      "id": "4d1365d4e64243ac89a1dbd1b7997631",
+      "label": "Ember Ring",
+      "duration": 0.8,
+      "modules": [
+        {
+          "id": "296ebf8c02484b5b8c99d36d64bc24ba",
+          "typeId": "uvfx.output.mesh",
+          "dataVersion": 1,
+          "shape": "Ring",
+          "material": "8b5c1268942360d4b89fe7eb36bea434:2100000",
+          "radius": 1.45,
+          "width": 0.085,
+          "tint": {
+            "r": 2.1,
+            "g": 0.55,
+            "b": 0.08,
+            "a": 1
+          }
+        },
+        {
+          "id": "bea56e773b604372ba475cff5d8fc89a",
+          "typeId": "uvfx.behavior.envelope",
+          "dataVersion": 1,
+          "opacity": {
+            "keys": [
+              [
+                0,
+                0
+              ],
+              [
+                0.15,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          "scale": {
+            "keys": [
+              [
+                0,
+                0.12
+              ],
+              [
+                0.5,
+                0.93
+              ],
+              [
+                1,
+                1.12
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "8b5c1268942360d4b89fe7eb36bea434:2100000",
+      "type": "Material"
+    }
+  ],
+  "qualitySettings": {
+    "policy": "InheritProject"
+  }
+}

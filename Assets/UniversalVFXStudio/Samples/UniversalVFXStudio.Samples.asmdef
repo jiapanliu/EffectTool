@@ -1,0 +1,5 @@
+{
+    "name":"UniversalVFXStudio.Samples",
+    "references":["UniversalVFXStudio.Runtime"],
+    "autoReferenced":false
+}

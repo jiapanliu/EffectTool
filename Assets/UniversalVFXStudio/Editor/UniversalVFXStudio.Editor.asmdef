@@ -1,0 +1,12 @@
+{
+  "name": "UniversalVFXStudio.Editor",
+  "references": [
+    "UniversalVFXStudio.Runtime",
+    "UniversalVFXStudio.Samples",
+    "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}

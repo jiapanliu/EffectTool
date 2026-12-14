@@ -1,0 +1,12 @@
+{
+    "name": "UniversalVFXStudio.MCP.Editor",
+    "references": ["UniversalVFXStudio.Automation.Editor","MCPForUnity.Editor"],
+    "includePlatforms": ["Editor"],
+    "defineConstraints": ["UVFX_HAS_MCP","UVFX_HAS_JSON"],
+    "versionDefines": [
+        {"name":"com.unity.nuget.newtonsoft-json","expression":"3.0.0","define":"UVFX_HAS_JSON"},
+        {"name":"com.coplaydev.unity-mcp","expression":"10.3.0","define":"UVFX_HAS_MCP"}
+    ],
+    "autoReferenced": false
+}
+

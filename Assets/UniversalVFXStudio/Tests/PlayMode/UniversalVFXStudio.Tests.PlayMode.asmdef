@@ -1,0 +1,12 @@
+{
+  "name": "UniversalVFXStudio.Tests.PlayMode",
+  "references": [
+    "UniversalVFXStudio.Runtime",
+    "UniversalVFXStudio.Samples"
+  ],
+  "includePlatforms": [],
+  "autoReferenced": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}
